@@ -1,0 +1,19 @@
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: "assets/images/news_logo.png"
+  #background_image: "assets/images/splash_screen.png"
+  #branding: assets/branding-development.png
+  color_dark: "#2C2C2C"
+  image_dark: "assets/images/news_logo.png"
+  #branding_dark: assets/branding-development.png
+
+  android_12:
+    image: "assets/images/news_logo.png"
+    icon_background_color: "#FFFFFF"
+    color: "#FFFFFF"
+
+    #branding: assets/branding-development.png
+
+    #image_dark: assets/logo-development.png
+    #icon_background_color_dark: "#121212"
+    #branding_dark: assets/branding-development.png
